@@ -1,4 +1,4 @@
-# Unit Converter
+# Password Generator
 
 This program generates secure passwords and Diceware-style passphrases.
 
@@ -19,7 +19,7 @@ Read a list of host:port pairs and report which of your services are up. Learns:
 
 > Concepts to nail here: comprehensions ([x for x in ...]), dict/set comprehensions, slicing, enumerate/zip, f-strings, exception handling, and the difference between mutable and immutable types.
 
-**Resources for unit-converter:**
+**Resources:**
 
 Automate the Boring Stuff with Python by Al Sweigart — free online. Work through chapters 1–6 here.
 Exercism Python track — small problems with mentor feedback, great for absorbing idioms.
